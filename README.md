@@ -139,10 +139,6 @@ The following features can be considered for future development:
 *These are possible future improvements, not claims about currently implemented functionality.*
 
 
-## 🔗 Project Repository
-
-[Spring Boot E-Commerce Website – GitHub](https://github.com/RohitMittal1/Spring-Boot-ecommerce-website)
-
 ## 📄 License
 
 No license has been specified for this repository yet. Please check the repository's licensing terms before reusing or distributing the source code.
